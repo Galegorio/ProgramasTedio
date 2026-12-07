@@ -1,0 +1,12 @@
+VSVersionInfo(
+  ffi=FixedFileInfo(filevers=(1, 1, 0, 0), prodvers=(1, 1, 0, 0)),
+  kids=[
+    StringFileInfo([StringTable('041604B0', [
+      StringStruct('FileDescription', 'Gato de Desktop'),
+      StringStruct('FileVersion', '1.1.0'),
+      StringStruct('ProductName', 'Gato de Desktop'),
+      StringStruct('ProductVersion', '1.1.0'),
+      StringStruct('OriginalFilename', 'GatoDesktop.exe')])]),
+    VarFileInfo([VarStruct('Translation', [0x0416, 1200])])
+  ]
+)
